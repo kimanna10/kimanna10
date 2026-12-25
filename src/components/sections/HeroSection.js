@@ -38,6 +38,7 @@ export default function HeroSection() {
         muted
         loop
         playsInline
+        preload="auto"
       >
         <source
           src="https://res.cloudinary.com/dbqsb90lj/video/upload/v1798157520/main-bg.webm"
