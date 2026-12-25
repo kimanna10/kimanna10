@@ -134,16 +134,14 @@
 
 @keyframes videoReveal {
   from {
-    filter: blur(1px);
-    transform: scale(1.05);
+    filter: brightness(0);
   }
 
   to {
-    filter: blur(0);
-    transform: scale(1);
+    filter: brightness(1);
   }
 }
 
 .animate-video-reveal {
-  animation: videoReveal 2s ease-out forwards;
+  animation: videoReveal 1s ease-out forwards;
 }
