@@ -8,7 +8,7 @@ export default function Contacts() {
   const t = useTranslations("Contacts");
 
   return (
-    <main className="min-h-dvh  overflow-hidden bg-background">
+    <main className="min-h-dvh overflow-hidden bg-background">
       <Heading title={t("title")} />
 
       <div className="flex flex-col justify-center relative z-10 w-full mt-20">
@@ -49,7 +49,7 @@ function ContactItem({ title, value, href }) {
   return href ? (
     <Link
       href={href}
-      className="block w-full"
+      className="block w-full cursor-alias "
       target={href.startsWith("http") ? "_blank" : undefined}
     >
       {content}

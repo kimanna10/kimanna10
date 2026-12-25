@@ -26,7 +26,8 @@
   ]
   },
   "Projects": {
-    "title": "프로젝트"
+    "title": "프로젝트",
+    "credits": "아티스트"
   },
   
   "Resume": {
@@ -76,6 +77,12 @@
       "degree": "학사",
       "major": "정보시스템공학"
     }
-  }
+  },
+  
+"NotFound": {
+  "title": "404",
+  "message": "존재하지 않는 페이지입니다.",
+  "back": "홈으로 돌아가기"
+}
 
 }

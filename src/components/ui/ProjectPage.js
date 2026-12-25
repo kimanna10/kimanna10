@@ -10,6 +10,8 @@ import { useEffect, useState } from "react";
 import Lightbox from "yet-another-react-lightbox";
 import "yet-another-react-lightbox/styles.css";
 
+import ProjectCredits from "@/components/ui/ProjectCredits";
+
 export default function ProjectPage({ initialProjects }) {
   const [open, setOpen] = useState(false);
   const [index, setIndex] = useState(0);
@@ -86,7 +88,7 @@ export default function ProjectPage({ initialProjects }) {
             return (
               <LoadableContent key={slide.video}>
                 {(setReady) => (
-                  <div className="w-full max-w-4xl aspect-video flex items-center justify-center">
+                  <div className="w-full max-w-4xl aspect-video flex items-center justify-center ">
                     {slide.type === "youtube" ? (
                       <iframe
                         src={slide.video}
@@ -117,6 +119,7 @@ export default function ProjectPage({ initialProjects }) {
         carousel={{ finite: true }}
         controller={{ touch: false }}
       />
+      <ProjectCredits projects={initialProjects} />
     </main>
   );
 }

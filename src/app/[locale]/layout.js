@@ -11,8 +11,8 @@ const sourceCodePro = Source_Code_Pro({
 });
 
 export const metadata = {
-  title: "KIM ANNA | Choreographer",
-  description: "Direction | Choreography ",
+  title: "KIM ANNA | Choreographer & Performance Director",
+  description: "Direction | Choreography",
 };
 
 export default async function RootLayout({ children, params }) {

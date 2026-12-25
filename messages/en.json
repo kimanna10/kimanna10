@@ -25,7 +25,8 @@
       ]
   },
   "Projects": {
-    "title": "Projects"
+    "title": "Projects",
+    "credits": "Artists"
   },
   "Resume": {
     "personal": {
@@ -74,5 +75,10 @@
       "degree": "Bachelor's degree",
       "major": "Information Systems"
     }
-  }
+  },
+  "NotFound": {
+  "title": "404",
+  "message": "This page doesn't exist.",
+  "back": "Back to home"
+}
 }

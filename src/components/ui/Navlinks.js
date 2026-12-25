@@ -35,7 +35,7 @@ export default function NavLinks({ onLinkClick }) {
             href={localizedHref} // 4. Используем локализованный путь
             onClick={onLinkClick}
             className={clsx(
-              "group relative text-3xl md:text-4xl lg:text-5xl transition-all duration-500 ease-out isolate",
+              "group relative text-3xl md:text-4xl lg:text-5xl transition-all duration-500 ease-out isolate cursor-alias ",
               isActive ? "pl-8" : "hover:pl-8",
             )}
           >

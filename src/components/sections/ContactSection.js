@@ -34,7 +34,7 @@ export default function ContactSection() {
             href={c.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-start  gap-2 group text-foreground/60 hover:text-foreground transition-all duration-300 "
+            className="flex items-center justify-start  gap-2 group text-foreground/60 hover:text-foreground transition-all duration-300 cursor-alias "
           >
             <div className="block md:p-2 rounded-lg md:border border-foreground/10 group-hover:bg-foreground/5 transition-colors">
               {c.icon}
