@@ -33,7 +33,7 @@ export default function HeroSection() {
     <section className="relative h-dvh w-full overflow-hidden bg-background">
       {/* Background video */}
       <video
-        className={`absolute top-0 left-0 h-full w-full object-cover transition-opacity duration-1200 ease-in-out`}
+        className={`absolute top-0 left-0 h-full w-full object-cover  animate-video-reveal`}
         autoPlay
         muted
         loop

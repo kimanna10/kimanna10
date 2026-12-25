@@ -47,8 +47,10 @@
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(0.1067 0 0); /* фон */
-  --foreground: oklch(0.9642 0 0); /* текст */
+  --background: oklch(0.1067 0 0);
+  /* фон */
+  --foreground: oklch(0.9642 0 0);
+  /* текст */
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
@@ -123,7 +125,25 @@
       cursor: pointer;
     }
   }
+
   body {
     @apply bg-background text-foreground;
   }
+}
+
+
+@keyframes videoReveal {
+  from {
+    filter: blur(1px);
+    transform: scale(1.05);
+  }
+
+  to {
+    filter: blur(0);
+    transform: scale(1);
+  }
+}
+
+.animate-video-reveal {
+  animation: videoReveal 2s ease-out forwards;
 }
