@@ -143,5 +143,5 @@
 }
 
 .animate-video-reveal {
-  animation: videoReveal 1s ease-out forwards;
+  animation: videoReveal 2s ease-out forwards;
 }
