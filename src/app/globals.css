@@ -130,18 +130,3 @@
     @apply bg-background text-foreground;
   }
 }
-
-
-@keyframes videoReveal {
-  from {
-    filter: brightness(0);
-  }
-
-  to {
-    filter: brightness(1);
-  }
-}
-
-.animate-video-reveal {
-  animation: videoReveal 2s ease-out forwards;
-}

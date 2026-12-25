@@ -33,7 +33,7 @@ export default function HeroSection() {
     <section className="relative h-dvh w-full overflow-hidden bg-background">
       {/* Background video */}
       <video
-        className={`absolute top-0 left-0 h-full w-full object-cover  animate-video-reveal`}
+        className={`absolute top-0 left-0 h-full w-full object-cover `}
         autoPlay
         muted
         loop
@@ -47,9 +47,7 @@ export default function HeroSection() {
         />
       </video>
 
-      <div
-        className={`absolute inset-0 bg-background/40 transition-opacity duration-900`}
-      />
+      <div className={`absolute inset-0 bg-background/40 `} />
 
       <motion.div
         initial={{ opacity: 0, scale: 0.9 }} // Чуть меньше
